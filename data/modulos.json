@@ -1,0 +1,308 @@
+{
+  "zonas": [
+    {
+      "id": "ciclo-escolar",
+      "titulo": "El ciclo escolar",
+      "descripcion": "Procesos que se configuran y ejecutan una vez por año académico, en orden.",
+      "tipo": "secuencial"
+    },
+    {
+      "id": "todos-los-dias",
+      "titulo": "Todos los días",
+      "descripcion": "Procesos recurrentes que el equipo ejecuta durante el año escolar.",
+      "tipo": "diario"
+    },
+    {
+      "id": "servicios-adicionales",
+      "titulo": "Servicios adicionales",
+      "descripcion": "Módulos opcionales que amplían las funcionalidades del sistema.",
+      "tipo": "opcional"
+    },
+    {
+      "id": "configuracion",
+      "titulo": "Configuración y administración",
+      "descripcion": "Ajustes de fondo que se configuran esporádicamente.",
+      "tipo": "config"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "inicio-de-ano",
+      "nombre": "Inicio de año",
+      "zona": "ciclo-escolar",
+      "orden": 1,
+      "icono": "settings",
+      "descripcion_corta": "Configuración académica y financiera",
+      "introduccion": "Aquí se definen los parámetros que rigen el año escolar: la estructura de grados y grupos, la escala de calificaciones, los períodos académicos y la configuración de cobros y convenios. Estas configuraciones son el punto de partida para los demás módulos del sistema.",
+      "capacidades": [
+        { "icono": "calendar", "texto": "Crear períodos y años académicos" },
+        { "icono": "book", "texto": "Definir grados, grupos y capacidades" },
+        { "icono": "coin", "texto": "Configurar tarifas y conceptos de cobro" },
+        { "icono": "file-certificate", "texto": "Ajustar escala de calificaciones y logros" }
+      ],
+      "relacionados": ["admisiones", "matriculas"]
+    },
+    {
+      "id": "admisiones",
+      "nombre": "Admisiones",
+      "zona": "ciclo-escolar",
+      "orden": 2,
+      "icono": "clipboard-text",
+      "descripcion_corta": "Pre-inscripción hasta aceptación",
+      "introduccion": "Gestiona el proceso de ingreso de nuevos estudiantes, desde el registro de aspirantes hasta la decisión de admisión. Permite hacer seguimiento a las solicitudes, adjuntar documentos y comunicarse con las familias durante el proceso.",
+      "capacidades": [
+        { "icono": "user-plus", "texto": "Registrar aspirantes y sus datos familiares" },
+        { "icono": "paperclip", "texto": "Recibir y verificar documentos requeridos" },
+        { "icono": "checks", "texto": "Aprobar, rechazar o poner en lista de espera" },
+        { "icono": "mail", "texto": "Enviar comunicados automáticos a las familias" }
+      ],
+      "relacionados": ["inicio-de-ano", "matriculas"]
+    },
+    {
+      "id": "matriculas",
+      "nombre": "Matrículas",
+      "zona": "ciclo-escolar",
+      "orden": 3,
+      "icono": "file-text",
+      "descripcion_corta": "Matrícula web, pagos y documentos",
+      "introduccion": "Centraliza el proceso de matrícula para estudiantes nuevos y continuos. Permite gestionar la matrícula web, asignar grupos, registrar documentos y hacer seguimiento al estado de pago. También cubre la configuración de asignaturas por grupo y el traslado de estudiantes.",
+      "capacidades": [
+        { "icono": "forms", "texto": "Activar y gestionar matrícula en línea" },
+        { "icono": "user-check", "texto": "Asignar estudiantes a grupos y asignaturas" },
+        { "icono": "credit-card", "texto": "Registrar pagos y descuentos de matrícula" },
+        { "icono": "folders", "texto": "Controlar el estado documental de cada estudiante" },
+        { "icono": "arrows-exchange", "texto": "Trasladar estudiantes entre grupos o sedes" }
+      ],
+      "relacionados": ["admisiones", "inicio-de-ano", "valoraciones"]
+    },
+    {
+      "id": "valoraciones",
+      "nombre": "Valoraciones",
+      "zona": "todos-los-dias",
+      "orden": 1,
+      "icono": "clipboard-check",
+      "descripcion_corta": "Notas, planeador y boletines",
+      "introduccion": "Permite a docentes registrar notas, gestionar el planeador de clase y generar boletines de desempeño. Coordinadores pueden hacer seguimiento del avance académico por grupo y período.",
+      "capacidades": [
+        { "icono": "pencil", "texto": "Ingresar y modificar notas por período" },
+        { "icono": "clipboard-list", "texto": "Crear y publicar planeadores de clase" },
+        { "icono": "report", "texto": "Generar y enviar boletines a padres" },
+        { "icono": "chart-bar", "texto": "Ver estadísticas de rendimiento por grupo" }
+      ],
+      "relacionados": ["matriculas", "atencion-a-padres"]
+    },
+    {
+      "id": "atencion-a-padres",
+      "nombre": "Atención a padres",
+      "zona": "todos-los-dias",
+      "orden": 2,
+      "icono": "message-circle",
+      "descripcion_corta": "Comunicados, PQRS y correos",
+      "introduccion": "Centraliza la comunicación entre la institución y las familias. Desde aquí se gestionan los comunicados masivos, las solicitudes PQRS y el envío de correos a segmentos específicos de la comunidad educativa.",
+      "capacidades": [
+        { "icono": "speakerphone", "texto": "Publicar comunicados en el portal de padres" },
+        { "icono": "message-report", "texto": "Recibir y gestionar PQRS" },
+        { "icono": "mail-forward", "texto": "Enviar correos a grupos de padres o cursos" },
+        { "icono": "history", "texto": "Consultar historial de comunicaciones" }
+      ],
+      "relacionados": ["eventos", "herramientas"]
+    },
+    {
+      "id": "eventos",
+      "nombre": "Eventos",
+      "zona": "todos-los-dias",
+      "orden": 3,
+      "icono": "calendar-event",
+      "descripcion_corta": "Programación de eventos",
+      "introduccion": "Permite crear y publicar eventos institucionales en el calendario del portal de padres. Se pueden asociar eventos a grupos específicos, definir recordatorios y registrar asistencia.",
+      "capacidades": [
+        { "icono": "calendar-plus", "texto": "Crear eventos y publicarlos en el portal" },
+        { "icono": "users", "texto": "Asignar eventos a grupos o toda la institución" },
+        { "icono": "bell", "texto": "Configurar notificaciones y recordatorios" },
+        { "icono": "list-check", "texto": "Registrar asistencia a eventos" }
+      ],
+      "relacionados": ["atencion-a-padres", "herramientas"]
+    },
+    {
+      "id": "herramientas",
+      "nombre": "Herramientas",
+      "zona": "todos-los-dias",
+      "orden": 4,
+      "icono": "tool",
+      "descripcion_corta": "Cobros masivos, importador y reportes",
+      "introduccion": "Reúne utilidades de gestión administrativa: cobros masivos, importación de datos desde Excel, generación de reportes personalizados y exportación de información. Es la sección de apoyo para tareas operativas de alto volumen.",
+      "capacidades": [
+        { "icono": "currency-dollar", "texto": "Generar cobros masivos por concepto o grupo" },
+        { "icono": "table-import", "texto": "Importar estudiantes o notas desde Excel" },
+        { "icono": "file-analytics", "texto": "Exportar reportes en PDF y Excel" },
+        { "icono": "database-export", "texto": "Hacer copias de información del sistema" }
+      ],
+      "relacionados": ["matriculas", "valoraciones"]
+    },
+    {
+      "id": "extracurriculares",
+      "nombre": "Extracurriculares",
+      "zona": "servicios-adicionales",
+      "orden": 1,
+      "icono": "run",
+      "descripcion_corta": "Gestión de actividades extracurriculares",
+      "introduccion": "Administra las actividades deportivas, culturales y de formación complementaria. Permite inscribir estudiantes, registrar asistencia y llevar el seguimiento de cada actividad.",
+      "capacidades": [
+        { "icono": "plus", "texto": "Crear y configurar actividades extracurriculares" },
+        { "icono": "user-plus", "texto": "Inscribir estudiantes y gestionar cupos" },
+        { "icono": "check", "texto": "Registrar asistencia a cada sesión" }
+      ],
+      "relacionados": ["matriculas", "bienestar-estudiantil"]
+    },
+    {
+      "id": "transporte",
+      "nombre": "Transporte",
+      "zona": "servicios-adicionales",
+      "orden": 2,
+      "icono": "bus",
+      "descripcion_corta": "Gestión de rutas escolares",
+      "introduccion": "Permite configurar las rutas de transporte escolar, asignar estudiantes a cada ruta y llevar el control de pagos del servicio.",
+      "capacidades": [
+        { "icono": "map-pin", "texto": "Crear y editar rutas con paradas" },
+        { "icono": "user-plus", "texto": "Asignar estudiantes a una ruta" },
+        { "icono": "coin", "texto": "Gestionar cobros del servicio de transporte" }
+      ],
+      "relacionados": ["matriculas", "herramientas"]
+    },
+    {
+      "id": "bienestar-estudiantil",
+      "nombre": "Bienestar estudiantil",
+      "zona": "servicios-adicionales",
+      "orden": 3,
+      "icono": "heart",
+      "descripcion_corta": "Seguimiento socioemocional",
+      "introduccion": "Centraliza el seguimiento al bienestar de los estudiantes: atenciones de psicoorientación, acuerdos de convivencia, seguimientos individuales y registros de incidencias.",
+      "capacidades": [
+        { "icono": "notes", "texto": "Registrar atenciones y seguimientos individuales" },
+        { "icono": "file-description", "texto": "Crear acuerdos de convivencia y compromisos" },
+        { "icono": "chart-line", "texto": "Ver historial de bienestar por estudiante" }
+      ],
+      "relacionados": ["atencion-a-padres", "extracurriculares"]
+    },
+    {
+      "id": "biblioteca",
+      "nombre": "Biblioteca",
+      "zona": "servicios-adicionales",
+      "orden": 4,
+      "icono": "books",
+      "descripcion_corta": "Catálogo y préstamos",
+      "introduccion": "Gestiona el inventario de recursos bibliográficos, los préstamos a estudiantes y docentes, y el control de devoluciones y multas.",
+      "capacidades": [
+        { "icono": "book-2", "texto": "Registrar y catalogar recursos bibliográficos" },
+        { "icono": "arrows-exchange", "texto": "Gestionar préstamos y devoluciones" },
+        { "icono": "coin", "texto": "Registrar multas por mora o daño" }
+      ],
+      "relacionados": ["herramientas", "recursos-fisicos"]
+    },
+    {
+      "id": "tienda-virtual",
+      "nombre": "Tienda virtual",
+      "zona": "servicios-adicionales",
+      "orden": 5,
+      "icono": "shopping-cart",
+      "descripcion_corta": "Venta de productos y servicios",
+      "introduccion": "Permite ofrecer y vender productos del colegio a las familias a través del portal: uniformes, útiles, servicios adicionales y más. Integra cobros al estado de cuenta del estudiante.",
+      "capacidades": [
+        { "icono": "package", "texto": "Crear y publicar productos en la tienda" },
+        { "icono": "shopping-bag", "texto": "Recibir y procesar pedidos de familias" },
+        { "icono": "receipt", "texto": "Integrar cobros al estado de cuenta" }
+      ],
+      "relacionados": ["herramientas", "atencion-a-padres"]
+    },
+    {
+      "id": "evaluacion-institucional",
+      "nombre": "Evaluación institucional",
+      "zona": "servicios-adicionales",
+      "orden": 6,
+      "icono": "certificate",
+      "descripcion_corta": "Encuestas y autoevaluación",
+      "introduccion": "Herramienta para diseñar y aplicar encuestas de autoevaluación institucional a docentes, estudiantes y padres, y consolidar los resultados para planes de mejora.",
+      "capacidades": [
+        { "icono": "list-details", "texto": "Diseñar encuestas y formularios de evaluación" },
+        { "icono": "send", "texto": "Aplicar encuestas a diferentes audiencias" },
+        { "icono": "chart-pie", "texto": "Ver y exportar resultados consolidados" }
+      ],
+      "relacionados": ["herramientas", "personal"]
+    },
+    {
+      "id": "recursos-fisicos",
+      "nombre": "Recursos físicos",
+      "zona": "servicios-adicionales",
+      "orden": 7,
+      "icono": "building-warehouse",
+      "descripcion_corta": "Inventario y reserva de espacios",
+      "introduccion": "Administra los recursos físicos de la institución: inventario de activos, reserva de salones y espacios, y control de equipos y materiales.",
+      "capacidades": [
+        { "icono": "clipboard-list", "texto": "Registrar y clasificar activos e inventario" },
+        { "icono": "calendar-time", "texto": "Reservar salones y espacios físicos" },
+        { "icono": "tools", "texto": "Gestionar mantenimientos y estados de activos" }
+      ],
+      "relacionados": ["biblioteca", "herramientas"]
+    },
+    {
+      "id": "proteccion",
+      "nombre": "Protección",
+      "zona": "configuracion",
+      "orden": 1,
+      "icono": "shield-lock",
+      "descripcion_corta": "Usuarios, permisos y auditoría",
+      "introduccion": "Controla quién tiene acceso al sistema y qué puede hacer. Desde aquí se crean usuarios, se asignan roles y permisos, y se consultan los registros de auditoría de actividad.",
+      "capacidades": [
+        { "icono": "user-circle", "texto": "Crear y administrar cuentas de usuario" },
+        { "icono": "lock", "texto": "Asignar roles y permisos por módulo" },
+        { "icono": "history", "texto": "Consultar registros de auditoría del sistema" }
+      ],
+      "relacionados": ["personal", "control-de-acceso"]
+    },
+    {
+      "id": "mi-institucion",
+      "nombre": "Mi institución",
+      "zona": "configuracion",
+      "orden": 2,
+      "icono": "building",
+      "descripcion_corta": "Datos generales del colegio",
+      "introduccion": "Aquí se configuran los datos generales de la institución: nombre, NIT, logo, sedes, rectores y demás información institucional que aparece en documentos y comunicados.",
+      "capacidades": [
+        { "icono": "info-circle", "texto": "Editar datos generales e identidad visual" },
+        { "icono": "map-pin", "texto": "Gestionar sedes y ubicaciones" },
+        { "icono": "signature", "texto": "Configurar firmantes para documentos oficiales" }
+      ],
+      "relacionados": ["proteccion", "personal"]
+    },
+    {
+      "id": "personal",
+      "nombre": "Personal",
+      "zona": "configuracion",
+      "orden": 3,
+      "icono": "id-badge-2",
+      "descripcion_corta": "Docentes y empleados",
+      "introduccion": "Gestiona el directorio de docentes y empleados de la institución: datos personales, cargo, asignación académica y documentos laborales.",
+      "capacidades": [
+        { "icono": "user-plus", "texto": "Registrar docentes y empleados" },
+        { "icono": "school", "texto": "Asignar materias y grupos a cada docente" },
+        { "icono": "file-text", "texto": "Adjuntar documentos del expediente laboral" }
+      ],
+      "relacionados": ["proteccion", "mi-institucion"]
+    },
+    {
+      "id": "control-de-acceso",
+      "nombre": "Control de acceso",
+      "zona": "configuracion",
+      "orden": 4,
+      "icono": "door",
+      "descripcion_corta": "Horarios de acceso al sistema",
+      "introduccion": "Permite definir franjas horarias en las que cada rol puede usar el sistema. Útil para restringir el acceso fuera del horario laboral o bloquear módulos durante períodos de cierre.",
+      "capacidades": [
+        { "icono": "clock", "texto": "Definir franjas horarias de acceso por rol" },
+        { "icono": "ban", "texto": "Bloquear acceso fuera de horario configurado" },
+        { "icono": "adjustments", "texto": "Configurar excepciones por usuario" }
+      ],
+      "relacionados": ["proteccion", "personal"]
+    }
+  ]
+}

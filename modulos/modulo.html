@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <title>Módulo — Centro de Aprendizaje SchoolPack</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/tabler-icons.min.css" />
+  <link rel="stylesheet" href="../css/styles.css?v=3" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===================================== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">
+        <img src="../assets/logo-schoolpack.png" class="header-logo-img" alt="SchoolPack">
+        <span class="logo-sep">|</span>
+        <span class="logo-sub">Centro de Aprendizaje</span>
+      </a>
+      <div class="header-search">
+        <i class="ti ti-search search-icon"></i>
+        <input type="search" placeholder="Buscar video o módulo…" autocomplete="off" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== BREADCRUMB ================================= -->
+  <nav class="module-breadcrumb">
+    <div class="container">
+      <a href="../index.html"><i class="ti ti-home" style="font-size:.875rem"></i> Inicio</a>
+      <span class="bc-sep"><i class="ti ti-chevron-right" style="font-size:.75rem"></i></span>
+      <span id="bc-modulo">Módulo</span>
+    </div>
+  </nav>
+
+  <!-- ===== CONTENIDO ================================== -->
+  <main id="page-content" style="visibility:hidden">
+
+    <!-- Bloque 1: Encabezado del módulo -->
+    <section class="module-header">
+      <div class="container">
+        <div class="module-header-inner">
+          <div class="module-icon-lg" id="mod-icon"></div>
+          <div class="module-header-text">
+            <h1 id="mod-nombre"></h1>
+            <p id="mod-intro"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque 2: Qué puedes hacer aquí -->
+    <section class="block-section">
+      <div class="container">
+        <div class="block-eyebrow">Qué puedes hacer aquí</div>
+        <div class="caps-grid" id="caps-grid"></div>
+      </div>
+    </section>
+
+    <!-- Bloque 3: Mini-índice -->
+    <div class="mini-index">
+      <div class="container">
+        <div class="mini-index-inner" id="mini-index"></div>
+      </div>
+    </div>
+
+    <!-- Bloque 4: Video destacado -->
+    <section class="featured-section">
+      <div class="container" id="featured-section"></div>
+    </section>
+
+    <!-- Bloque 5: Lista de videos -->
+    <section class="video-list-section">
+      <div class="container" id="video-list-container"></div>
+    </section>
+
+    <!-- Bloque 6: Módulos relacionados -->
+    <section class="related-modules" id="related-modules">
+      <div class="container">
+        <div class="block-eyebrow">Módulos relacionados</div>
+        <div class="related-modules-grid" id="related-modules-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Centro de Aprendizaje SchoolPack &nbsp;·&nbsp; Uso exclusivo para clientes</p>
+    </div>
+  </footer>
+
+  <!-- Panel overlay y panel de video (creados dinámicamente por modulo.js) -->
+
+  <script src="../data/modulos-data.js?v=3"></script>
+  <script src="../js/panel-video.js?v=3"></script>
+  <script src="../js/modulo.js?v=3"></script>
+</body>
+</html>

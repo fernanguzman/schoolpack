@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <title>Centro de Aprendizaje — SchoolPack</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/tabler-icons.min.css" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===================================== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">
+        <img src="assets/logo-schoolpack.png" class="header-logo-img" alt="SchoolPack">
+        <span class="logo-sep">|</span>
+        <span class="logo-sub">Centro de Aprendizaje</span>
+      </a>
+      <div class="header-search">
+        <i class="ti ti-search search-icon"></i>
+        <input type="search" id="global-search" placeholder="Buscar video o módulo…" autocomplete="off" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ======================================= -->
+  <main class="site-main">
+
+    <!-- Hero -->
+    <section class="home-hero">
+      <div class="container">
+        <h1>¿Qué quieres aprender hoy?</h1>
+        <p>Encuentra videotutoriales paso a paso de cada proceso del sistema SchoolPack, organizados por módulo y función.</p>
+      </div>
+    </section>
+
+    <!-- Content rendered by main.js -->
+    <div id="home-content">
+      <div class="loading-state">
+        <i class="ti ti-loader"></i>
+        Cargando módulos…
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Centro de Aprendizaje SchoolPack &nbsp;·&nbsp; Uso exclusivo para clientes</p>
+    </div>
+  </footer>
+
+  <script src="data/modulos-data.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>
